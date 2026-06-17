@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Shiree Khan 👋
 
-<!--
-**ShireeKhan27/ShireeKhan27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+State Project Manager | Disaster Management | Programme Implementation | Monitoring & Evaluation | Public Sector Operations
 
-Here are some ideas to get you started:
+Currently working with The Bharat Scouts and Guides in collaboration with NDMA, Government of India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Work
+
+- Disaster Risk Reduction
+- Volunteer Mobilization
+- Programme Management
+- SOP Development
+- Monitoring & Evaluation
+- Youth Development
+- Government Coordination
+- Reporting Frameworks
+
+## Current Projects
+
+- Yuva Aapda Mitra Programme
+- State Monitoring Systems
+- Disaster Volunteer Coordination
+- Reporting Automation Framework

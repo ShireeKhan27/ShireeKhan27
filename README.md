@@ -1,6 +1,6 @@
 # Hi, I'm Shiree Khan 👋
 
-State Project Manager | Disaster Management | Programme Implementation | Monitoring & Evaluation | Public Sector Operations
+Project Manager | Disaster Risk Reduction (DRR) | AI for Public Health & Community Resilience | Bioinformatics Researcher | UN & Sustainable Development Enthusiast
 
 Currently working with The Bharat Scouts and Guides in collaboration with NDMA, Government of India.
 
